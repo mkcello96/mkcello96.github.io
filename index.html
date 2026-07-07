@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+	<!--
+	Melissa Forbis's Project Webpage
+	-->
+	
+	<head>
+		<title>Melissa Forbis</title>
+
+		<link href="index.css" type="text/css" rel="stylesheet" />
+
+	</head>
+
+	<body>
+		<div id="pagecontent">
+			<div id="leftpagecontent">
+				<h3>
+				Subway Simulator
+				</h3>
+				<p>
+				Subway Simulator is an Unreal Engine-powered game which allows players to ride subway trains in real-time as they travel in the world. It utilizes publicly-available gtfs-realtime data (see https://gtfs.org/realtime/reference/ for more info) to track relevant station and train data, which is the same data that a lot of popular transportation apps like Google Maps use. 
+				</p>
+				<p>
+To play, download/run the .exe below, and then simply pick a starting station and wait for a northbound or southbound train to show up. And then get on one :). Use the standard WASD keys to move, and the mouse for camera movement. If you find yourself waiting too much, you might check Google Maps to find a station with more trains, or a route with more frequent stops. Have fun!
+
+				</p>
+				<p>
+<b><a href="http://www.google.com">subway-simulator.exe</a></b>
+
+
+				</p>
+				<p>
+Currently Subway Simulator supports routes 1-7 of the New York Metro system, and can be easily extended to support other routes/cities as long as they have a gtfs-realtime feed. 
+
+
+				</p>
+
+				<p>
+It's a work in progress, and I'm adding more features to make it more entertaining/interesting/usable (feel free to let me know if you have any suggestions!).
+
+				</p>
+
+				<h4>
+				Video demo:
+				</h4>
+
+				<p>demo</p>
+
+				<h4>
+				Technical details: 
+				</h4>
+				<p>
+
+				Under the hood, Subway Simulator uses multi-threading (Unreal's FRunnableThread) to separate the game logic from the gtfs-realtime feed queries. A background thread queries the feed periodically and reports any findings to the main game logic thread. Generally, while the player is on a train the background thread searches for trip updates, and when they are not it will search for arrivals to the current station (but there are exceptions – one of the game's features is that you can see other incoming trains at a station even if you don't get off your train at that station).
+				</p>
+				<p>
+				Collision detection is used to check if the player is on the train when it is leaving the station.  
+				</p>
+
+				<p>
+				Unreal DataTables are used to store and query gtfs-static data. While gtfs-realtime data provides information in real time, that information is typically identifiers such as a trip ID: <tripId>. These identifiers can be used to query the static data, to find displayable information such as the station name, train route number, and trip headsign. The New York Metro provides a usage guide for doing these lookups and generally making sense of the gtfs-realtime data: <link>.
+				</p>
+
+				<h4>
+				About me: 
+				</h4>
+				<p>
+
+I'm a game developer with ~8 years of software engineering experience. I enjoy modeling real-world systems using software. LinkedIn: https://www.linkedin.com/in/melissa-forbis-3a7bb484/
+				</p>
+				
+				<h4>
+				Other projects:
+				</h4>
+				<p>
+
+If you like Subway Simulator you might also like my other system-y project, Elevate: (<link>). Elevate is a realistic dual elevator controller, which allows users to simulate different elevator configurations and provides detailed statistics such as average wait time and ride time.
+				</p>
+				<p>
+
+I got started with Unity by taking Coursera's Intro to Game Developement course.  We built Box Shooter (<link>), which is a two-level shooter built using Unity3D. Includes animations, particles, collisions, triggers, and smooth level transition.			
+				</p>
+
+
+
+		
+			</div>
+		</div>
+
+	</body>
+</html>

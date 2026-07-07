@@ -1,0 +1,102 @@
+body {
+	margin:0px;
+	padding:0px;
+	background-color:black;
+	font-family:Verdana, Tahoma, sans-serif;
+}
+
+* {
+  color: white;
+}
+
+#leftpagecontent, #rightpagecontent {
+	float: left;
+	padding: 15px;
+}
+
+#leftpagecontent {
+	width: 70%;
+	background-color:black;
+	
+}
+
+#rightpagecontent {
+	width: 20%;
+}
+
+#pagecontent {
+	width:80%;
+	padding-top:0px;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+#banner {
+	overflow: hidden;
+	padding:0px;
+}
+
+#banner, #rightpagecontent {
+	background-color:black;
+}
+
+#banner img {
+	vertical-align:bottom;
+}
+
+h3 {
+	font-size: large;
+	padding: 30px;
+	padding-bottom: 20px;
+}
+
+h1, h2 {
+	display: inline;
+}
+
+h1 {
+	padding-bottom:10px;
+}
+
+span {
+	position: absolute;
+	left: 40px;
+	top: 35px;
+}
+
+h4 {
+	padding: 30px;
+	padding-bottom: 20px;
+	font-size: medium;
+}
+
+
+img {
+	float: right;
+}
+
+div {
+	padding: 10px;
+}
+
+p {
+	padding-left: 30px;
+}
+
+p, li {
+	font-size: small;
+}
+
+p img {
+	padding: 5px;
+}
+
+#projects {
+	margin-bottom: 0px;
+	margin-top: 40px;
+	padding-bottom: 0px;
+}	
+
+#mazebuilder a {
+	font-size: small;
+}
